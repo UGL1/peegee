@@ -529,6 +529,13 @@
         "code": "d5e818e8e54b31defb8aeb03be4714da60167392a3132f2a9c7c72fb66b84324"
     },
     {
+        "name": "T951x3",
+        "model": "T951",
+        "rpm": 650,
+        "y_offsets":[60, 50, 42, 38, 37, 37, 37, 31, 22, 15, 7, 0],
+        "code": "d5e818e8e54b31defb8aeb03be4714da60167392a3132f2a9c7c72fb66b84324"
+    },
+    {
         "name": "T03",
         "rpm": 700,
         "y_offsets": [
